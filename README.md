@@ -1,16 +1,17 @@
-## Hi there 👋
+ Hi there 👋 I'm Thejas R
+ 
+ 🎓 Electronics and Communication Engineering Student
+ Interested in Electronics, Embedded Systems and IoT.
+Learning programming and hardware development.
+Exploring Arduino, Microcontrollers and Digital Electronics Raspberry pi.
+Interested in building real-world engineering projects.
 
-<!--
-**ThejasR03/ThejasR03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Interests
+Embedded Systems
+Internet of Things (IoT)
+Digital Electronics
+VLSI Design
+C Programming
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+Smart Autonomous Skin Cancer Detection Using Raspberry Pi 
